@@ -1,0 +1,53 @@
+# ==========================================
+# Robots.txt for Al Khair Islamic Finance
+# Website: https://al-khair-islamic-loans.netlify.app/
+# ==========================================
+
+# Allow all search engines to crawl the site
+User-agent: *
+Allow: /
+
+# Block system, error, and utility files from being indexed
+Disallow: /301error.html
+Disallow: /404.html
+Disallow: /sitemap.html
+Disallow: /assets/
+Disallow: /css/
+Disallow: /js/
+Disallow: /images/
+
+# ==========================================
+# Sitemap Location
+# ==========================================
+Sitemap: https://al-khair-islamic-loans.netlify.app/sitemap.xml
+
+# ==========================================
+# Specific Directives for Major Search Engines
+# ==========================================
+
+# Google
+User-agent: Googlebot
+Allow: /
+Disallow: /301error.html
+Disallow: /404.html
+Disallow: /sitemap.html
+
+# Bing
+User-agent: Bingbot
+Allow: /
+Disallow: /301error.html
+Disallow: /404.html
+Disallow: /sitemap.html
+
+# ==========================================
+# Block specific bad bots / AI Scrapers (Optional)
+# If you want to prevent AI from scraping your content, uncomment below:
+# ==========================================
+# User-agent: GPTBot
+# Disallow: /
+# 
+# User-agent: ChatGPT-User
+# Disallow: /
+# 
+# User-agent: CCBot
+# Disallow: /

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+
+    <!-- Homepage -->
+    <url>
+        <loc>https://al-khair-islamic-loans.netlify.app/index.html</loc>
+        <lastmod>2026-12-8</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>1.00</priority>
+    </url>
+
+    <!-- Main Pages -->
+    <url>
+        <loc>https://al-khair-islamic-loans.netlify.app/about-alkhair-islamic-loan.html</loc>
+        <lastmod>2026-11-16</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.90</priority>
+    </url>
+
+    <url>
+        <loc>https://al-khair-islamic-loans.netlify.app/al-khair-islamic-bank.html</loc>
+        <lastmod>2026-11-16</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.95</priority>
+    </url>
+
+    <!-- Loan & Calculator Pages -->
+    <url>
+        <loc>https://al-khair-islamic-loans.netlify.app/about-alkhair-islamic-loan.html</loc>
+        <lastmod>2026-11-16</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.90</priority>
+    </url>
+
+    <url>
+        <loc>https://al-khair-islamic-loans.netlify.app/al-khair-islamic-bank-loan-apply-online.html</loc>
+        <lastmod>2026-11-16</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.90</priority>
+    </url>
+
+    <!-- Contact & Support Pages -->
+    <url>
+        <loc>https://al-khair-islamic-loans.netlify.app/alkhair-bank-loan-contact-number.html</loc>
+        <lastmod>2026-11-16</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.85</priority>
+    </url>
+
+    <url>
+        <loc>https://al-khair-islamic-loans.netlify.app/al-khair-bank-customer-care-number.html</loc>
+        <lastmod>2026-11-16</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.85</priority>
+    </url>
+
+    <!-- Blog & FAQ Pages -->
+    <url>
+        <loc>https://al-khair-islamic-loans.netlify.app/al-khair-islamic-bank-loan-faq.html</loc>
+        <lastmod>2026-11-16</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.80</priority>
+    </url>
+
+    <url>
+        <loc>https://al-khair-islamic-loans.netlify.app/al-khair-islamic-bank-blog.html</loc>
+        <lastmod>2026-11-16</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.75</priority>
+    </url>
+
+    <!-- Utility / Sitemap Pages -->
+    <url>
+        <loc>https://al-khair-islamic-loans.netlify.app/sitemap.html</loc>
+        <lastmod>2026-11-16</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.30</priority>
+    </url>
+
+    <!-- System & Error Pages -->
+    <url>
+        <loc>https://al-khair-islamic-loans.netlify.app/301error.html</loc>
+        <lastmod>2026-11-16</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.10</priority>
+    </url>
+
+</urlset>
